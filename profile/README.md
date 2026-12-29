@@ -7,6 +7,7 @@ Community-built apps, tools, and experiments written in [Blood](https://github.c
 ## Projects
 
 - [BloodPack](https://github.com/madewithblood/bloodpack) — pack any repository into token-efficient LLM context. Single tiny binary, CLI, MCP server, and Blood library, with built-in secret redaction.
+- [Anything Blood](https://github.com/madewithblood/anything-blood) — a curated index of apps, libraries, tools, and experiments actually built in Blood, plus community lists and a watchlist.
 
 ## Get involved
 
